@@ -1,0 +1,15 @@
+.DS_Store
+.vscode/
+.idea/
+node_modules/
+.env*
+*.log
+*.zip
+*.pdf
+*.doc*
+*.xlsx
+*.csv
+*.pem
+*.key
+*private*
+*test*
