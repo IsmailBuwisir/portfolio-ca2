@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en-IE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ismail Buwisir | Computing &amp; Software Engineering</title>
+    <meta
+      name="description"
+      content="Ismail Buwisir, a computing student in Dublin. Explore my software engineering projects, accessibility work at Workhuman and technical skills."
+    />
+    <link rel="icon" href="assets/icons/mark.svg" />
+    <script src="js/theme.js"></script>
+    <link rel="stylesheet" href="assets/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="assets/vendor/bootstrap.bundle.min.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/education.js"></script>
+    <script defer src="js/projects.js"></script>
+    <script defer src="js/github.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" aria-hidden="true" class="position-absolute">
+      <filter id="paper-cut" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -10 -10 -10 29 0"
+        />
+      </filter>
+    </svg>
+    <a class="visually-hidden-focusable skip" href="#home">Skip to content</a>
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg container" aria-label="Main">
+        <a class="navbar-brand" href="#home" aria-label="Ismail Buwisir home"
+          ><img
+            src="assets/icons/mark.svg"
+            alt=""
+            width="31"
+            height="31"
+          />IB</a
+        >
+        <div class="collapse navbar-collapse" id="navigation">
+          <div class="navbar-nav">
+            <a class="nav-link" href="#home">Home</a
+            ><a class="nav-link" href="#about">About</a
+            ><a class="nav-link" href="#education">Education</a
+            ><a class="nav-link" href="#projects">Projects</a
+            ><a class="nav-link" href="#experience">Experience</a
+            ><a class="nav-link" href="#skills">Skills</a
+            ><a class="nav-link" href="#contact">Contact</a>
+          </div>
+        </div>
+        <div class="tools d-flex align-items-center gap-2">
+          <a
+            class="round"
+            href="https://github.com/IsmailBuwisir"
+            aria-label="Ismail on GitHub"
+            ><svg aria-hidden="true" class="icon">
+              <use href="assets/icons/sprite.svg#github"></use></svg
+          ></a>
+          <button id="theme" class="round" aria-label="Switch to dark mode">
+            <svg aria-hidden="true" class="icon">
+              <use href="assets/icons/sprite.svg#moon"></use></svg
+            ><svg aria-hidden="true" class="icon">
+              <use href="assets/icons/sprite.svg#sun"></use>
+            </svg>
+          </button>
+          <button
+            class="navbar-toggler round"
+            data-bs-toggle="collapse"
+            data-bs-target="#navigation"
+            aria-controls="navigation"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <svg aria-hidden="true" class="icon">
+              <use href="assets/icons/sprite.svg#menu"></use></svg
+            ><svg aria-hidden="true" class="icon">
+              <use href="assets/icons/sprite.svg#x"></use>
+            </svg>
+          </button>
+        </div>
+      </nav>
+      <div class="reading" aria-hidden="true"></div>
+    </header>
+    <main>
+      <section id="home" tabindex="-1" class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <p class="eyebrow location">
+              <svg aria-hidden="true" class="icon">
+                <use href="assets/icons/sprite.svg#map-pin"></use>
+              </svg>
+              Dublin, Ireland
+            </p>
+            <h1>Ismail Buwisir<span>.</span></h1>
+            <p class="role">Computing Student &amp; Software Engineer</p>
+            <p class="intro">
+              I’m a final-year student at TU Dublin. I build accessible web
+              applications and recently spent eight months working on software
+              at Workhuman.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn primary" href="#projects"
+                >View Projects
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#arrow-down"></use></svg
+              ></a>
+              <button
+                class="btn secondary"
+                data-bs-toggle="modal"
+                data-bs-target="#contactModal"
+              >
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#mail"></use>
+                </svg>
+                Contact Me
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-5 artwork">
+            <img
+              width="1254"
+              height="1254"
+              src="assets/images/workstation.webp"
+              alt="Illustration of a vintage computer, a plant and a cup of coffee"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </section>
+      <section id="about">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-4">
+              <h2><span aria-hidden="true">/ 01</span> About me</h2>
+            </div>
+            <div class="col-lg-8">
+              <p class="lead">
+                I like following a problem from the interface down to the code
+                that makes it work.
+              </p>
+              <p>
+                During my internship at Workhuman, I used VoiceOver to track
+                down accessibility issues in Safari and Chrome. Hearing how a
+                screen reader announced a control changed the way I think about
+                labels and keyboard focus.
+              </p>
+              <p>
+                I’m studying Computing at TU Dublin’s Tallaght campus. After
+                graduation, I want to work across frontend and backend
+                development and learn more about running reliable services in
+                the cloud.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="education">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-5">
+              <h2><span aria-hidden="true">/ 02</span> Education</h2>
+              <h3>BSc in Computing</h3>
+              <p>
+                Technological University Dublin<br />Tallaght campus · Expected
+                2027
+              </p>
+              <a
+                class="textlink"
+                href="https://www.tudublin.ie/study/undergraduate/courses/computing-general-entrytu859/"
+                >Course catalogue
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#arrow-up-right"></use></svg
+              ></a>
+            </div>
+            <div class="col-lg-7">
+              <div
+                class="d-flex align-items-center justify-content-between gap-2 flex-wrap"
+              >
+                <label class="fw-bold" for="year">Academic year</label
+                ><select class="form-select w-auto" id="year" disabled>
+                  <option>Loading…</option>
+                </select>
+              </div>
+              <div id="results"></div>
+              <p class="small" role="status" id="summary">Loading modules…</p>
+              <button class="btn secondary" id="reload-years" hidden>
+                Retry loading modules
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="container">
+          <h2><span aria-hidden="true">/ 03</span> Selected projects</h2>
+          <div class="controls d-flex flex-wrap align-items-center gap-2 mb-4">
+            <div
+              role="group"
+              aria-label="Filter projects"
+              class="d-flex flex-wrap gap-2"
+              id="filters"
+            >
+              <button aria-pressed="true" data-filter="all">
+                All Projects
+              </button>
+              <button aria-pressed="false" data-filter="full-stack">
+                Full-stack
+              </button>
+              <button aria-pressed="false" data-filter="frontend">
+                Frontend
+              </button>
+              <button aria-pressed="false" data-filter="accessibility">
+                Accessibility
+              </button>
+            </div>
+            <span id="count" role="status" class="small ms-md-auto"></span>
+          </div>
+          <div class="row g-4" id="work">
+            <article class="col-md-6" data-tags="full-stack">
+              <div class="card h-100">
+                <img
+                  src="assets/images/trolley.svg"
+                  alt=""
+                  width="600"
+                  height="232"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <p class="eyebrow">Year 2 · Full-stack</p>
+                  <h3>Trolley Management System</h3>
+                  <p>
+                    Staff need to know which trolleys are available. I built a
+                    responsive interface, connected it to Supabase for live
+                    status changes and tested it on Linux.
+                  </p>
+                  <div
+                    class="d-flex align-items-center flex-wrap gap-2 mt-auto"
+                  >
+                    <span class="badge">SvelteKit</span
+                    ><span class="badge">Supabase</span
+                    ><span class="badge">Linux</span
+                    ><a
+                      class="textlink"
+                      aria-label="Trolley Management System on GitHub"
+                      href="https://github.com/IsmailBuwisir/Y2projectREPO"
+                      >View code
+                      <svg aria-hidden="true" class="icon">
+                        <use
+                          href="assets/icons/sprite.svg#arrow-up-right"
+                        ></use></svg
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6" data-tags="frontend accessibility">
+              <div class="card h-100">
+                <img
+                  src="assets/images/validator.svg"
+                  alt=""
+                  width="600"
+                  height="232"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <p class="eyebrow">Year 3 · Work placement</p>
+                  <h3>Accessibility validator</h3>
+                  <p>
+                    It’s easy to miss accessibility problems until late in
+                    development. At Workhuman I contributed to a plugin that
+                    helps engineers catch them earlier.
+                  </p>
+                  <div
+                    class="d-flex align-items-center flex-wrap gap-2 mt-auto"
+                  >
+                    <span class="badge">Accessibility</span
+                    ><span class="badge">Frontend</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6" data-tags="frontend accessibility">
+              <div class="card h-100">
+                <img
+                  src="assets/images/portfolio.svg"
+                  alt=""
+                  width="600"
+                  height="232"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <p class="eyebrow">Year 4 · Frontend</p>
+                  <h3>Interactive portfolio</h3>
+                  <p>
+                    I wanted visitors to explore my coursework and live
+                    repositories in one place. I built this site with
+                    keyboard-friendly filters and dynamic data views.
+                  </p>
+                  <div
+                    class="d-flex align-items-center flex-wrap gap-2 mt-auto"
+                  >
+                    <span class="badge">JavaScript</span
+                    ><span class="badge">Bootstrap</span
+                    ><span class="badge">JSON</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6" data-tags="frontend">
+              <div class="card h-100">
+                <img
+                  src="assets/images/hub.svg"
+                  alt=""
+                  width="600"
+                  height="232"
+                  class="card-img-top"
+                />
+                <div class="card-body">
+                  <p class="eyebrow">Personal · Prototype</p>
+                  <h3>Recognition Hub</h3>
+                  <p>
+                    In my free time, I built a prototype for sharing
+                    appreciation with teammates. I created a feed and a form
+                    that adds messages in memory for the current session.
+                  </p>
+                  <div
+                    class="d-flex align-items-center flex-wrap gap-2 mt-auto"
+                  >
+                    <span class="badge">React</span
+                    ><span class="badge">TypeScript</span
+                    ><span class="badge">JSON</span
+                    ><a
+                      class="textlink"
+                      aria-label="Recognition Hub on GitHub"
+                      href="https://github.com/IsmailBuwisir/RecognitionHubproj"
+                      >View code
+                      <svg aria-hidden="true" class="icon">
+                        <use
+                          href="assets/icons/sprite.svg#arrow-up-right"
+                        ></use></svg
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p id="empty" hidden>
+            No projects match this filter. Choose All Projects to see
+            everything.
+          </p>
+          <div class="repos">
+            <div
+              class="d-flex justify-content-between align-items-center gap-3 flex-wrap"
+            >
+              <h3 class="m-0">
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#github"></use>
+                </svg>
+                Latest on GitHub
+              </h3>
+              <a
+                class="textlink"
+                href="https://github.com/IsmailBuwisir?tab=repositories"
+                >All repositories
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#arrow-up-right"></use></svg
+              ></a>
+            </div>
+            <p id="repo-status" class="small mt-3" role="status">
+              Loading public repositories…
+            </p>
+            <div class="row gy-4" id="repositories"></div>
+            <button id="retry" class="btn secondary" hidden>Try again</button>
+          </div>
+        </div>
+      </section>
+      <section id="experience">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-4">
+              <h2><span aria-hidden="true">/ 04</span> Experience</h2>
+              <p class="eyebrow">Jan – Aug 2026</p>
+            </div>
+            <div class="col-lg-8">
+              <h3 class="lead">Software Engineering Intern</h3>
+              <p class="employer">Workhuman · Dublin, Ireland</p>
+              <p>
+                On the Recognition &amp; Celebrations team, I worked on React
+                and TypeScript microfrontends for a platform serving around nine
+                million users.
+              </p>
+              <ul class="details">
+                <li>
+                  Built a message editor with media support, character limits
+                  controlled by feature flags and editing permissions based on
+                  user roles.
+                </li>
+                <li>
+                  Fixed screen reader and keyboard issues and maintained
+                  translation keys for international users.
+                </li>
+                <li>
+                  Traced a production crash to missing API values, added
+                  fallback behaviour and verified the fix in staging.
+                </li>
+                <li>
+                  Worked in an Agile team using GitLab code reviews, automated
+                  regression tests and CI/CD pipelines. I also upgraded
+                  dependencies flagged by Snyk.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-4">
+              <h2><span aria-hidden="true">/ 05</span> Technical skills</h2>
+            </div>
+            <div class="col-lg-8">
+              <dl class="skills m-0">
+                <div>
+                  <dt>
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#code-xml"></use>
+                    </svg>
+                    Languages
+                  </dt>
+                  <dd>Java, Python, TypeScript, JavaScript</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#panels-top-left"></use>
+                    </svg>
+                    Frontend
+                  </dt>
+                  <dd>HTML, CSS, React, SvelteKit, Bootstrap</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#server"></use>
+                    </svg>
+                    Backend
+                  </dt>
+                  <dd>Node.js, Express.js, REST APIs</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#database"></use>
+                    </svg>
+                    Databases
+                  </dt>
+                  <dd>Supabase</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#cloud"></use>
+                    </svg>
+                    Cloud &amp; DevOps
+                  </dt>
+                  <dd>AWS, Docker, Kubernetes, GitLab CI/CD, Linux</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#flask-conical"></use>
+                    </svg>
+                    Testing
+                  </dt>
+                  <dd>Playwright, Cypress, VoiceOver</dd>
+                </div>
+                <div>
+                  <dt>
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#wrench"></use>
+                    </svg>
+                    Tools
+                  </dt>
+                  <dd>Git, GitLab, Snyk</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="leadership">
+        <div class="container">
+          <h2>
+            <span aria-hidden="true">/ 06</span> Achievements &amp; leadership
+          </h2>
+          <div class="row gy-4">
+            <div class="col-md-4">
+              <svg aria-hidden="true" class="icon">
+                <use href="assets/icons/sprite.svg#award"></use>
+              </svg>
+              <h3>Award of Excellence</h3>
+              <p class="eyebrow">Workhuman · 2026</p>
+              <p>
+                Recognised early in my internship for the quality and impact of
+                my engineering contributions.
+              </p>
+            </div>
+            <div class="col-md-4">
+              <svg aria-hidden="true" class="icon">
+                <use href="assets/icons/sprite.svg#users"></use>
+              </svg>
+              <h3>ISOC President</h3>
+              <p class="eyebrow">TU Dublin · 2023–2024</p>
+              <p>
+                I organised Islamic Society events, coordinating logistics with
+                students, university staff and community partners.
+              </p>
+            </div>
+            <div class="col-md-4">
+              <svg aria-hidden="true" class="icon">
+                <use href="assets/icons/sprite.svg#heart-handshake"></use>
+              </svg>
+              <h3>Volunteer in The Gambia</h3>
+              <p class="eyebrow">MATW Charity · 2022–2023</p>
+              <p>
+                I helped Muslims Around The World Charity set up an orphanage,
+                supporting logistics and working with the local community.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-5">
+              <h2><span aria-hidden="true">/ 07</span> Get in touch</h2>
+              <p>
+                Interested in discussing a project or a graduate software
+                engineering role?
+              </p>
+              <button
+                class="btn primary"
+                data-bs-toggle="modal"
+                data-bs-target="#contactModal"
+              >
+                Contact Me
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#arrow-up-right"></use>
+                </svg>
+              </button>
+            </div>
+            <div class="col-lg-6 offset-lg-1 align-self-center">
+              <div class="contacts">
+                <div>
+                  <svg aria-hidden="true" class="icon">
+                    <use href="assets/icons/sprite.svg#mail"></use></svg
+                  ><a href="mailto:x00211366@mytudublin.ie"
+                    >x00211366@mytudublin.ie</a
+                  ><button
+                    class="copy round"
+                    aria-label="Copy email address"
+                    title="Copy email address"
+                  >
+                    <svg aria-hidden="true" class="icon">
+                      <use href="assets/icons/sprite.svg#copy"></use>
+                    </svg>
+                  </button>
+                </div>
+                <div>
+                  <svg aria-hidden="true" class="icon">
+                    <use href="assets/icons/sprite.svg#github"></use></svg
+                  ><a href="https://github.com/IsmailBuwisir"
+                    >github.com/IsmailBuwisir
+                    <svg aria-hidden="true" class="icon">
+                      <use
+                        href="assets/icons/sprite.svg#arrow-up-right"
+                      ></use></svg
+                  ></a>
+                </div>
+                <div>
+                  <svg aria-hidden="true" class="icon">
+                    <use href="assets/icons/sprite.svg#map-pin"></use>
+                  </svg>
+                  Dublin, Ireland
+                </div>
+                <p role="status" class="small"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="interests">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-4">
+              <h2><span aria-hidden="true">/ 08</span> Off screen</h2>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <h3>
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#dumbbell"></use>
+                </svg>
+                Calisthenics
+              </h3>
+              <p>
+                I like breaking a movement into small steps and practising until
+                they come together.
+              </p>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <h3>
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#book-open"></use>
+                </svg>
+                Reading
+              </h3>
+              <p>
+                A good book is my favourite way to slow down after a day at the
+                keyboard.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div
+        class="container d-flex align-items-center justify-content-between gap-3 flex-wrap"
+      >
+        <span>© 2026 Ismail Buwisir</span
+        ><button class="textlink" id="top">
+          Back to top
+          <svg aria-hidden="true" class="icon">
+            <use href="assets/icons/sprite.svg#arrow-up"></use>
+          </svg>
+        </button>
+      </div>
+    </footer>
+    <div
+      class="modal fade"
+      id="contactModal"
+      tabindex="-1"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-description"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <h2 class="modal-title" id="modal-title">Contact me</h2>
+            <button
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p id="modal-description">
+              Email me directly or explore my work on GitHub.
+            </p>
+            <div class="contacts">
+              <div>
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#mail"></use></svg
+                ><a href="mailto:x00211366@mytudublin.ie"
+                  >x00211366@mytudublin.ie</a
+                ><button
+                  class="copy round"
+                  aria-label="Copy email address"
+                  title="Copy email address"
+                >
+                  <svg aria-hidden="true" class="icon">
+                    <use href="assets/icons/sprite.svg#copy"></use>
+                  </svg>
+                </button>
+              </div>
+              <div>
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#github"></use></svg
+                ><a href="https://github.com/IsmailBuwisir"
+                  >github.com/IsmailBuwisir
+                  <svg aria-hidden="true" class="icon">
+                    <use
+                      href="assets/icons/sprite.svg#arrow-up-right"
+                    ></use></svg
+                ></a>
+              </div>
+              <div>
+                <svg aria-hidden="true" class="icon">
+                  <use href="assets/icons/sprite.svg#map-pin"></use>
+                </svg>
+                Dublin, Ireland
+              </div>
+              <p role="status" class="small"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
