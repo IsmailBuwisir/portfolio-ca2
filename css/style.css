@@ -321,7 +321,7 @@ h3 {
   background: var(--panel);
   font-weight: 750;
 }
-.table tr > *:last-child {
+.table tr > *:last-child:not(:only-child) {
   text-align: right;
 }
 #filters button {

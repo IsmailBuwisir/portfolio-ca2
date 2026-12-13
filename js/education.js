@@ -20,9 +20,10 @@ function renderYear() {
     "Year " + year.year + " · Selected modules";
   const header = table.createTHead().insertRow();
   const showSemester = modules.some((module) => module.semester != null);
-  const headings = showSemester
-    ? ["Module", "Semester", "Grade"]
-    : ["Module", "Grade"];
+  const showGrades = modules.some((module) => module.grade != null);
+  const headings = ["Module"];
+  if (showSemester) headings.push("Semester");
+  if (showGrades) headings.push("Grade");
   for (const title of headings) {
     const cell = document.createElement("th");
     cell.scope = "col";
@@ -43,12 +44,13 @@ function renderYear() {
       typeof grade === "string" && /^[A-F][+-]?$|^(Pass|Fail)$/i.test(grade);
     if (numeric) marks.push(grade);
     if (numeric || letter || module.completed === true) completed++;
-    row.insertCell().textContent = numeric ? grade + "%" : letter ? grade : "—";
+    if (showGrades)
+      row.insertCell().textContent = numeric ? grade + "%" : letter ? grade : "—";
   }
   results.append(table);
   summary.textContent = completed
     ? completed + " completed out of " + modules.length + " listed modules."
-    : "Course catalogue examples. Individual results are private.";
+    : "Examples from the TU Dublin course catalogue.";
   if (marks.length && marks.length === completed) {
     const total = marks.reduce((sum, value) => sum + value, 0);
     summary.textContent +=

@@ -2,33 +2,33 @@
   {
     "year": 4,
     "modules": [
-      { "name": "Data Visualisation", "grade": null },
-      { "name": "Private Cloud Architecture", "grade": null },
-      { "name": "Enterprise Performance Architecture", "grade": null }
+      { "name": "Data Visualisation" },
+      { "name": "Private Cloud Architecture" },
+      { "name": "Enterprise Performance Architecture" }
     ]
   },
   {
     "year": 3,
     "modules": [
-      { "name": "Computer Networking", "grade": null },
-      { "name": "Public Cloud Architecting", "grade": null },
-      { "name": "Work Placement", "semester": 6, "grade": null }
+      { "name": "Computer Networking" },
+      { "name": "Public Cloud Architecting" },
+      { "name": "Work Placement", "semester": 6 }
     ]
   },
   {
     "year": 2,
     "modules": [
-      { "name": "Databases", "grade": null },
-      { "name": "Cloud Computing", "grade": null },
-      { "name": "Project", "grade": null }
+      { "name": "Databases" },
+      { "name": "Cloud Computing" },
+      { "name": "Project" }
     ]
   },
   {
     "year": 1,
     "modules": [
-      { "name": "Software Development", "grade": null },
-      { "name": "The Nature of Enterprise Computing", "grade": null },
-      { "name": "Web User Experience and Database Design", "grade": null }
+      { "name": "Software Development" },
+      { "name": "The Nature of Enterprise Computing" },
+      { "name": "Web User Experience and Database Design" }
     ]
   }
 ]
